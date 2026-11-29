@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tinkerfall — Physics Sandbox</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <header>
+    <h1>⚙️ Tinkerfall</h1>
+    <p class="subtitle">Build it. Break it. Launch it. — a physics sandbox</p>
+    <div id="score">Score 0</div>
+  </header>
+
+  <nav id="levels" aria-label="Levels"></nav>
+
+  <div id="levelBar">
+    <div>
+      <strong id="levelName">1 · Span the Gap</strong>
+      <span id="levelTag"></span>
+    </div>
+    <div id="budget">Parts 0 / 24</div>
+  </div>
+
+  <div id="stage">
+    <canvas id="game" width="1280" height="720"></canvas>
+    <div id="banner" role="status"></div>
+  </div>
+
+  <div id="goalBar">
+    <span id="goalText"></span>
+    <span id="status"></span>
+  </div>
+
+  <div id="toolbar" aria-label="Build tools"></div>
+  <p id="hint"></p>
+
+  <div id="controls">
+    <button id="playBtn">▶ Play (Space)</button>
+    <button id="resetBtn">↺ Reset level (R)</button>
+    <button id="clearBtn">🧹 Clear build (C)</button>
+    <button id="muteBtn">🔊 Sound on (M)</button>
+  </div>
+
+  <footer>
+    <p>Keys: 1–0 switch tools · Space play / fire rockets · P pause · R reset · C clear · M mute · ← → switch level</p>
+    <p>How to play: pick a tool, drag beams between points, drop wheels, rockets and balloons, then press Play and watch physics do its thing. Stars are earned by finishing a level under par.</p>
+  </footer>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
